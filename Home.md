@@ -3,7 +3,7 @@
 
 系统支持多套主题，点右上角图标即可切换：
 
-![主题](https://github.com/yobett/oec-img/raw/main/screenshots主题.png)
+![主题](https://github.com/yobett/oec-img/raw/main/screenshots/主题.png)
 
 暗主题1：
 
