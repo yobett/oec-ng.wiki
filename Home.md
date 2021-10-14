@@ -1,7 +1,9 @@
 
 ## 总体界面
 
-系统支持多套主题，点右上角图标即可切换。
+系统支持多套主题，点右上角图标即可切换：
+
+![主题](https://github.com/yobett/oec-img/raw/main/screenshots主题.png)
 
 暗主题1：
 
