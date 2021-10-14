@@ -17,11 +17,3 @@
 
 菜单分四个部分：市场、资产 & 订单、策略和系统。
 
-![菜单1](https://github.com/yobett/oec-img/raw/main/screenshots/菜单1.png)
-
-
-
-
-
-![菜单2](https://github.com/yobett/oec-img/raw/main/screenshots/菜单2.png)
-
