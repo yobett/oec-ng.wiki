@@ -3,15 +3,21 @@
 
 ![总体1](https://github.com/yobett/oec-img/raw/main/screenshots/总体1.png)
 
-## 主题
+## 总体界面
 
 系统支持多套主题，点右上角图标即可切换。
 
-![主题](https://github.com/yobett/oec-img/raw/main/screenshots/主题.png)
+亮主题：
 
-以下为一个亮主题：
+![亮主题1](https://github.com/yobett/oec-img/raw/main/screenshots/亮主题1.png)
 
-![亮主题](https://github.com/yobett/oec-img/raw/main/screenshots/亮主题.png)
+![亮主题2](https://github.com/yobett/oec-img/raw/main/screenshots/亮主题2.png)
+
+暗主题：
+
+![暗主题1](https://github.com/yobett/oec-img/raw/main/screenshots/暗主题1.png)
+
+![暗主题2](https://github.com/yobett/oec-img/raw/main/screenshots/暗主题2.png)
 
 ## 功能菜单
 
