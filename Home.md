@@ -37,25 +37,25 @@
 
 总体在涨：
 
-![亮主题2](https://github.com/yobett/oec-img/raw/main/screenshots/通知/页面通知-平均涨跌.png)
+![页面通知-平均涨跌](https://github.com/yobett/oec-img/raw/main/screenshots/通知/页面通知-平均涨跌.png)
 
 个别币种在涨：
 
-![亮主题2](https://github.com/yobett/oec-img/raw/main/screenshots/通知/页面通知-涨跌.png)
+![页面通知-涨跌](https://github.com/yobett/oec-img/raw/main/screenshots/通知/页面通知-涨跌.png)
 
 如果用户已切换到别的标签页或已切换到别的窗口，则弹出浏览器通知。
 
 个别币种在涨：
 
-![亮主题2](https://github.com/yobett/oec-img/raw/main/screenshots/通知/浏览器通知-涨跌.png)
+![浏览器通知-涨跌](https://github.com/yobett/oec-img/raw/main/screenshots/通知/浏览器通知-涨跌.png)
 
 策略已调整为密切关注（临近交易点）：
 
-![亮主题2](https://github.com/yobett/oec-img/raw/main/screenshots/通知/浏览器通知-关注级别.png)
+![浏览器通知-关注级别](https://github.com/yobett/oec-img/raw/main/screenshots/通知/浏览器通知-关注级别.png)
 
 策略已自动下单：
 
-![亮主题2](https://github.com/yobett/oec-img/raw/main/screenshots/通知/浏览器历史通知-已下单.png)
+![浏览器历史通知-已下单](https://github.com/yobett/oec-img/raw/main/screenshots/通知/浏览器历史通知-已下单.png)
 
 ## 功能菜单
 
